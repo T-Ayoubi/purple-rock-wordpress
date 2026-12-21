@@ -1,0 +1,70 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Purple Rock 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+"X-Domain: purplerock\n"
+
+msgid "Services"
+msgstr "الخدمات"
+
+msgid "Previous"
+msgstr "السابق"
+
+msgid "Next"
+msgstr "التالي"
+
+msgid "Purple Rock in numbers"
+msgstr "‏Purple Rock بالأرقام"
+
+msgid "Previous testimonial"
+msgstr "الشهادة السابقة"
+
+msgid "Skip to content"
+msgstr "الانتقال إلى المحتوى"
+
+msgid "Next testimonial"
+msgstr "الشهادة التالية"
+
+msgid "Header menu"
+msgstr "القائمة العلوية"
+
+msgid "Footer columns (top level = column title)"
+msgstr "أعمدة التذييل (المستوى الأول = عنوان العمود)"
+
+msgid "Footer legal links"
+msgstr "الروابط القانونية في التذييل"
+
+msgid "Footer"
+msgstr "التذييل"
+
+msgid "Menu"
+msgstr "القائمة"
+
+msgid "Nothing found"
+msgstr "لم يتم العثور على أي نتائج"
+
+msgid "Go to the homepage"
+msgstr "الذهاب إلى الصفحة الرئيسية"
+
+#, php-format
+msgid "Show case study: %s"
+msgstr "عرض دراسة الحالة: %s"
+
+msgid "Main"
+msgstr "الرئيسية"
+
+msgid "Previous person"
+msgstr "الشخص السابق"
+
+msgid "Next person"
+msgstr "الشخص التالي"
+
+msgid "Back to top"
+msgstr "العودة إلى الأعلى"
+
+#, php-format
+msgid "The Purple Rock theme needs these plugins to be active: %s."
+msgstr "يحتاج قالب Purple Rock إلى تفعيل هذه الإضافات: %s."

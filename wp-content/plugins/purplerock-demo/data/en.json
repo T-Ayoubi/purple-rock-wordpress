@@ -1,0 +1,487 @@
+{
+	"home_title": "Home",
+	"tagline": "Security and IT solutions in Dubai and Jeddah",
+	"seo": {
+		"title": "Security & IT Solutions in Dubai and Jeddah | Purple Rock",
+		"metadesc": "SIRA-certified CCTV and security systems, managed IT, infrastructure and event IT rentals. Purple Rock has served 100+ businesses across MENA since 2012.",
+		"image": "@share-en"
+	},
+	"sections": {
+		"header": {
+			"link": {
+				"url": "#contact",
+				"title": "Let’s Talk"
+			}
+		},
+		"hero": {
+			"line_1": "Shaping the",
+			"line_2": "future of sec{u}rity",
+			"line_3": "with integrated",
+			"line_4": "IT s{o}lutions.",
+			"pill_text": "We combine technology, design and experience to deliver technical and innovative solutions.",
+			"work_link": {
+				"url": "#projects",
+				"title": "Discover Our Work"
+			},
+			"scroll_label": "Scroll",
+			"certifications_label": "Our Certifications",
+			"certification_logo_1": "@certification-mcc-wide",
+			"certification_logo_2": "@certification-sira"
+		},
+		"intro": {
+			"label": "Our Solutions & Services",
+			"heading": "We provide *comprehensive expertise* and *end-to-end solutions* to drive secure digital transformation together.",
+			"text": "Our teams lead businesses and organizations through a secure, collaborative approach—from risk assessment and solution design to system deployment and ongoing IT security management.",
+			"link": {
+				"url": "#services",
+				"title": "Learn More"
+			}
+		},
+		"services": {
+			"heading": "Our services"
+		},
+		"about": {
+			"label": "Who we are",
+			"heading": "Since 2012, *Purple Rock* has served *100+* businesses across the MENA region successfully.",
+			"link": {
+				"url": "#story",
+				"title": "Discover More About Us"
+			},
+			"image": "@about-security-team",
+			"image_alt": "Security officers monitoring screens in a control room",
+			"text": "<p>Purple Rock Security Control and Security Systems is an enthusiastic and organized establishment that provides a wide range of <a href=\"#services\">IT Security Solutions</a>, <a href=\"#services\">IT infrastructure</a>, annual maintenance services along with <a href=\"#services\">Event Rentals</a>.</p><p>Purple Rock is a leading services provider for <a href=\"#services\">CCTV Surveillance</a>, certified by <a href=\"#certification\">SIRA</a>, Security Industry Regulatory Agency, along with integrated IT and <a href=\"#services\">Communication Solutions</a>.</p>",
+			"link_1": {
+				"url": "#services",
+				"title": "Learn About Our Services & Solutions"
+			},
+			"link_2": {
+				"url": "#contact",
+				"title": "Contact Us to Elevate Your Security"
+			}
+		},
+		"team": {
+			"label": "Our team",
+			"heading": "Dedicated security experts at your service",
+			"link": {
+				"url": "#team",
+				"title": "See All Heroes"
+			}
+		},
+		"case_studies": {
+			"label": "Case studies",
+			"heading": "Empowering *tomorrow's security* with integrated *IT and surveillance* solutions.",
+			"text": "From advanced CCTV surveillance to seamless IT infrastructure, Purple Rock Security delivers tailored solutions backed by SIRA certification. Trust us for dependable security, maintenance, and event rentals, designed to keep your operations safe and connected.",
+			"link": {
+				"url": "#projects",
+				"title": "All Case Studies"
+			}
+		},
+		"testimonials": {
+			"label": "Directly From Our Clients"
+		},
+		"clients": {
+			"label": "Our clients",
+			"heading": "We've had the pleasure of working with",
+			"text": "To deliver robust and innovative security solutions that empower our clients to stand out confidently in their industries.",
+			"link": {
+				"url": "#contact",
+				"title": "Become a Client"
+			},
+			"face_1": "@client-face-1",
+			"face_2": "@client-face-2",
+			"face_3": "@client-face-3",
+			"face_4": "@client-face-4"
+		},
+		"stats": {
+			"heading": "Purple Rock in numbers",
+			"stat_1": {
+				"number": 100,
+				"suffix": "+",
+				"label": "Clients",
+				"image": "@stat-clients"
+			},
+			"stat_2": {
+				"number": 20,
+				"suffix": "+",
+				"label": "Business Partners",
+				"image": "@stat-partners"
+			},
+			"stat_3": {
+				"number": 35,
+				"suffix": "+",
+				"label": "Team Members",
+				"image": "@stat-team"
+			},
+			"stat_4": {
+				"number": 10,
+				"suffix": "+",
+				"label": "Years in Business",
+				"image": "@stat-years"
+			}
+		},
+		"story": {
+			"label": "Our story",
+			"heading": "We Are *Purple Rock*.\nBorn in Dubai.\nExpanded to Jeddah.",
+			"text": "<p>Aligning security and technology excellence with business growth through strategic planning, innovative solutions, and dedicated support.</p><p>Join a proactive team that values expertise and teamwork in every project.</p>",
+			"link_1": {
+				"url": "#contact",
+				"title": "Reach Us"
+			},
+			"link_2": {
+				"url": "#contact",
+				"title": "Join Our Team"
+			},
+			"image": "@story-dubai",
+			"image_alt": "Dubai skyline"
+		},
+		"certification": {
+			"label": "Certification",
+			"heading": "We are committed to quality including all the relevant codes and standards in fire safety.",
+			"item_1": {
+				"logo": "@certification-sira",
+				"caption": "SIRA Certified"
+			},
+			"item_2": {
+				"logo": "@certification-mcc",
+				"caption": "MCC Certified"
+			}
+		},
+		"news": {
+			"label": "Fresh updates",
+			"heading": "Latest from Purple Rock"
+		},
+		"contact": {
+			"label": "Get in touch",
+			"heading": "We are a full-service provider at the forefront of evolving IT security and infrastructure solutions.",
+			"link": {
+				"url": "mailto:info@purplerock.com",
+				"title": "Drop us a Line"
+			},
+			"contact_label": "Drop us a line",
+			"email": "info@purplerock.com",
+			"phone": "+971 4 3233 914",
+			"social_label": "We are social",
+			"social_1": {
+				"url": "#",
+				"title": "LinkedIn"
+			},
+			"social_2": {
+				"url": "#",
+				"title": "Instagram"
+			}
+		},
+		"footer": {
+			"address_1": {
+				"title": "United Arab Emirates",
+				"text": "Purple Rock Security Control Trading LLC\nSheikh Hamdan Building, Dubai International Real Estate Bldg, Office M02 – Dubai\nPost Box: 37502, Al Quoz, Dubai, UAE"
+			},
+			"address_2": {
+				"title": "Saudi Arabia",
+				"text": "Purple Rock Security and Information Technology Est\nBuilding 6700, Street Al Ashhab, Mishrifah Dist. 4050\nPO Box 23335, Jeddah, Saudi Arabia"
+			},
+			"contact_title": "Contact Us",
+			"contact_text": "<p>United Arab Emirates<br><span dir=\"ltr\">+971 4 3233914</span><br><a href=\"mailto:hello@purplerockdubai.com\">hello@purplerockdubai.com</a></p><p>Saudi Arabia<br><span dir=\"ltr\">+971 503899307</span><br><a href=\"mailto:KSA@purplerockdubai.com\">KSA@purplerockdubai.com</a></p>",
+			"copyright": "©2025 Purple Rock Security Control Trading LLC. All Rights Reserved"
+		}
+	},
+	"items": {
+		"pr_service": [
+			{
+				"title": "Event IT Rentals and Solutions",
+				"image": "service-event-rentals",
+				"service_text": "Offering end-to-end managed IT support across United Arab Emirates and Saudi Arabia, we keep your business running smoothly, securely, and efficiently, allowing you to focus on growth without IT concerns.",
+				"service_link": {
+					"url": "#contact",
+					"title": "Learn More"
+				}
+			},
+			{
+				"title": "Managed IT Services",
+				"image": "service-managed-it",
+				"service_text": "Day-to-day monitoring, support and maintenance of your systems by one dedicated team.",
+				"service_link": {
+					"url": "#contact",
+					"title": "Learn More"
+				}
+			},
+			{
+				"title": "IT Infrastructure",
+				"image": "service-infrastructure",
+				"service_text": "Networks, servers and structured cabling, designed and installed to grow with your business.",
+				"service_link": {
+					"url": "#contact",
+					"title": "Learn More"
+				}
+			},
+			{
+				"title": "IT Services",
+				"image": "service-event-rentals",
+				"service_text": "Practical IT support for offices, sites and events, from setup to daily operation.",
+				"service_link": {
+					"url": "#contact",
+					"title": "Learn More"
+				}
+			},
+			{
+				"title": "ELV & Security",
+				"image": "service-managed-it",
+				"service_text": "CCTV, access control and other low-voltage systems, planned as one connected solution.",
+				"service_link": {
+					"url": "#contact",
+					"title": "Learn More"
+				}
+			},
+			{
+				"title": "Cloud Solutions",
+				"image": "service-infrastructure",
+				"service_text": "Secure cloud services that keep your data available and your teams connected.",
+				"service_link": {
+					"url": "#contact",
+					"title": "Learn More"
+				}
+			},
+			{
+				"title": "SIRA",
+				"image": "service-managed-it",
+				"service_text": "Security systems that follow the requirements of the Security Industry Regulatory Agency.",
+				"service_link": {
+					"url": "#contact",
+					"title": "Learn More"
+				}
+			}
+		],
+		"pr_team": [
+			{
+				"title": "Nithin Raghunath",
+				"image": "team-nithin-raghunath",
+				"team_role": "Senior IT Consultant"
+			},
+			{
+				"title": "Team Member",
+				"image": "team-member-2",
+				"team_role": "Security Engineer"
+			},
+			{
+				"title": "Team Member",
+				"image": "team-member-3",
+				"team_role": "Network Specialist"
+			},
+			{
+				"title": "Team Member",
+				"image": "team-member-4",
+				"team_role": "Project Manager"
+			}
+		],
+		"pr_case_study": [
+			{
+				"title": "XP",
+				"image": "case-xp",
+				"case_link": {
+					"url": "#projects",
+					"title": "View case study"
+				}
+			},
+			{
+				"title": "WWE",
+				"image": "case-wwe",
+				"case_link": {
+					"url": "#projects",
+					"title": "View case study"
+				}
+			},
+			{
+				"title": "Dakar",
+				"image": "case-dakar",
+				"case_link": {
+					"url": "#projects",
+					"title": "View case study"
+				}
+			},
+			{
+				"title": "Event IT Rentals",
+				"image": "service-event-rentals",
+				"case_link": {
+					"url": "#projects",
+					"title": "View case study"
+				}
+			},
+			{
+				"title": "IT Infrastructure",
+				"image": "service-infrastructure",
+				"case_link": {
+					"url": "#projects",
+					"title": "View case study"
+				}
+			}
+		],
+		"pr_testimonial": [
+			{
+				"title": "ClearSense",
+				"image": "testimonial-clearsense",
+				"testimonial_quote": "Purple Rock has become an essential asset for our security needs. They're proactive, keep us informed, and consistently meet every deadline. As a CEO, this is the reliable partner everyone wants by their side.",
+				"testimonial_person": "Vir Davinder Singh",
+				"testimonial_logo": "@testimonial-clearsense-logo"
+			},
+			{
+				"title": "Company name",
+				"image": "team-member-4",
+				"testimonial_quote": "This is a sample testimonial. Replace it with a real client quote in the dashboard, under Testimonials.",
+				"testimonial_person": "Client name"
+			}
+		],
+		"pr_client": [
+			{
+				"title": "Hazza Bin Zayed",
+				"image": "client-hazza-bin-zayed"
+			},
+			{
+				"title": "Al Khaleej Sugar",
+				"image": "client-al-khaleej-sugar"
+			},
+			{
+				"title": "RAKBANK",
+				"image": "client-rakbank"
+			},
+			{
+				"title": "African + Eastern",
+				"image": "client-african-eastern"
+			},
+			{
+				"title": "The Indian High School",
+				"image": "client-indian-high-school"
+			},
+			{
+				"title": "Arabia Gas",
+				"image": "client-arabia-gas"
+			}
+		]
+	},
+	"category": "Insights",
+	"posts": [
+		{
+			"title": "Customer Experience",
+			"excerpt": "Quick Fixes For Common Wi-Fi Connectivity Issues In Dubai [2024 Updates]"
+		},
+		{
+			"title": "Queue Management",
+			"excerpt": "Advanced Queue Management Solutions To Enhance Hospital Efficiency And Patient Satisfaction"
+		},
+		{
+			"title": "Remote Work",
+			"excerpt": "Guide To Setting Up Remote Access: A Tutorial For Enabling Smooth Remote Work In Dubai"
+		},
+		{
+			"title": "Video Surveillance",
+			"excerpt": "What To Check Before You Install A CCTV System In Your Business"
+		},
+		{
+			"title": "Cloud Security",
+			"excerpt": "Simple Steps To Keep Your Company Data Safe In The Cloud"
+		}
+	],
+	"post_content": "This is a sample article. The assessment covers the homepage only, so the full text is a placeholder.",
+	"menus": {
+		"primary": [
+			{
+				"title": "About",
+				"url": "#about"
+			},
+			{
+				"title": "Solutions & Services",
+				"url": "#services"
+			},
+			{
+				"title": "Projects",
+				"url": "#projects"
+			},
+			{
+				"title": "Insights",
+				"url": "#insights"
+			}
+		],
+		"footer": [
+			{
+				"title": "About",
+				"url": "#about",
+				"children": [
+					{
+						"title": "Who We Are",
+						"url": "#about"
+					},
+					{
+						"title": "Meet Our Founder",
+						"url": "#team"
+					},
+					{
+						"title": "Our Clients",
+						"url": "#clients"
+					},
+					{
+						"title": "Testimonials",
+						"url": "#testimonials"
+					},
+					{
+						"title": "Frequently Asked Questions",
+						"url": "#"
+					}
+				]
+			},
+			{
+				"title": "Solutions & Services",
+				"url": "#services",
+				"children": [
+					{
+						"title": "Event IT Rentals and Solutions",
+						"url": "#services"
+					},
+					{
+						"title": "IT Services",
+						"url": "#services"
+					},
+					{
+						"title": "Managed IT Services",
+						"url": "#services"
+					},
+					{
+						"title": "IT Infrastructure",
+						"url": "#services"
+					},
+					{
+						"title": "ELV & Security",
+						"url": "#services"
+					},
+					{
+						"title": "Cloud Solutions",
+						"url": "#services"
+					},
+					{
+						"title": "SIRA",
+						"url": "#certification"
+					}
+				]
+			},
+			{
+				"title": "Projects",
+				"url": "#projects"
+			},
+			{
+				"title": "Insights",
+				"url": "#insights"
+			}
+		],
+		"legal": [
+			{
+				"title": "Privacy Policy",
+				"url": "#"
+			},
+			{
+				"title": "Terms of Use",
+				"url": "#"
+			}
+		]
+	},
+	"image_alt": {
+		"certification-mcc-wide": "MCC",
+		"certification-sira": "SIRA"
+	}
+}

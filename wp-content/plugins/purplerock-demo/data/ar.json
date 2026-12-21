@@ -1,0 +1,483 @@
+{
+	"home_title": "الرئيسية",
+	"tagline": "حلول الأمن وتقنية المعلومات في دبي وجدة",
+	"seo": {
+		"title": "حلول الأمن وتقنية المعلومات في دبي وجدة | Purple Rock",
+		"metadesc": "أنظمة أمن وكاميرات مراقبة معتمدة من SIRA، وخدمات تقنية معلومات مُدارة، وبنية تحتية، وتأجير معدات للفعاليات. خدمنا أكثر من 100 شركة منذ عام 2012.",
+		"image": "@share-ar"
+	},
+	"sections": {
+		"header": {
+			"link": {
+				"url": "#contact",
+				"title": "لنتحدث"
+			}
+		},
+		"hero": {
+			"line_1": "نصوغ مستقبل",
+			"line_2": "الأمن من {} خلال",
+			"line_3": "حلول تقنية",
+			"line_4": "معلومات {} متكاملة",
+			"pill_text": "نجمع بين التقنية والتصميم والخبرة لنقدّم حلولاً تقنية مبتكرة.",
+			"work_link": {
+				"url": "#projects",
+				"title": "اكتشف أعمالنا"
+			},
+			"scroll_label": "مرّر لأسفل",
+			"certifications_label": "شهاداتنا",
+			"certification_logo_1": "@certification-mcc-wide",
+			"certification_logo_2": "@certification-sira"
+		},
+		"intro": {
+			"label": "حلولنا وخدماتنا",
+			"heading": "نقدّم *خبرة شاملة* و*حلولاً متكاملة* لنقود معاً تحولاً رقمياً آمناً.",
+			"text": "تقود فرقنا الشركات والمؤسسات من خلال نهج آمن وتعاوني، بدءاً من تقييم المخاطر وتصميم الحلول، ووصولاً إلى تشغيل الأنظمة وإدارة أمن تقنية المعلومات بشكل مستمر.",
+			"link": {
+				"url": "#services",
+				"title": "اعرف المزيد"
+			}
+		},
+		"services": {
+			"heading": "خدماتنا"
+		},
+		"about": {
+			"label": "من نحن",
+			"heading": "منذ عام 2012، قدّمت *Purple Rock* خدماتها بنجاح لأكثر من *100* شركة في منطقة الشرق الأوسط وشمال أفريقيا.",
+			"link": {
+				"url": "#story",
+				"title": "اكتشف المزيد عنا"
+			},
+			"image": "@about-security-team",
+			"image_alt": "موظفو أمن يراقبون الشاشات في غرفة تحكم",
+			"text": "<p>‏Purple Rock Security Control and Security Systems مؤسسة طموحة ومنظّمة تقدّم مجموعة واسعة من <a href=\"#services\">حلول أمن تقنية المعلومات</a> و<a href=\"#services\">البنية التحتية لتقنية المعلومات</a> وخدمات الصيانة السنوية، إلى جانب <a href=\"#services\">تأجير معدات الفعاليات</a>.</p><p>تُعدّ Purple Rock مزوداً رائداً لخدمات <a href=\"#services\">المراقبة بالكاميرات (CCTV)</a>، وهي معتمدة من <a href=\"#certification\">SIRA</a>، مؤسسة تنظيم الصناعة الأمنية، إلى جانب حلول تقنية المعلومات و<a href=\"#services\">الاتصالات</a> المتكاملة.</p>",
+			"link_1": {
+				"url": "#services",
+				"title": "تعرّف على خدماتنا وحلولنا"
+			},
+			"link_2": {
+				"url": "#contact",
+				"title": "تواصل معنا لتعزيز أمنك"
+			}
+		},
+		"team": {
+			"label": "فريقنا",
+			"heading": "خبراء أمن متخصصون في خدمتك",
+			"link": {
+				"url": "#team",
+				"title": "تعرّف على جميع أبطالنا"
+			}
+		},
+		"case_studies": {
+			"label": "دراسات الحالة",
+			"heading": "نعزّز *أمن المستقبل* بحلول متكاملة في *تقنية المعلومات والمراقبة*.",
+			"text": "من أنظمة المراقبة المتطورة بالكاميرات إلى البنية التحتية السلسة لتقنية المعلومات، تقدّم Purple Rock Security حلولاً مصممة خصيصاً ومدعومة بشهادة SIRA. ثق بنا للحصول على خدمات موثوقة في الأمن والصيانة وتأجير معدات الفعاليات، تحافظ على أمان عملياتك واتصالها.",
+			"link": {
+				"url": "#projects",
+				"title": "جميع دراسات الحالة"
+			}
+		},
+		"testimonials": {
+			"label": "مباشرةً من عملائنا"
+		},
+		"clients": {
+			"label": "عملاؤنا",
+			"heading": "كان من دواعي سرورنا العمل معهم",
+			"text": "نقدّم حلولاً أمنية قوية ومبتكرة تمكّن عملاءنا من التميّز بثقة في قطاعاتهم.",
+			"link": {
+				"url": "#contact",
+				"title": "كن عميلاً لدينا"
+			},
+			"face_1": "@client-face-1",
+			"face_2": "@client-face-2",
+			"face_3": "@client-face-3",
+			"face_4": "@client-face-4"
+		},
+		"stats": {
+			"heading": "‏Purple Rock بالأرقام",
+			"stat_1": {
+				"number": 100,
+				"suffix": "+",
+				"label": "عميل",
+				"image": "@stat-clients"
+			},
+			"stat_2": {
+				"number": 20,
+				"suffix": "+",
+				"label": "شريك أعمال",
+				"image": "@stat-partners"
+			},
+			"stat_3": {
+				"number": 35,
+				"suffix": "+",
+				"label": "عضو في الفريق",
+				"image": "@stat-team"
+			},
+			"stat_4": {
+				"number": 10,
+				"suffix": "+",
+				"label": "سنوات من الخبرة",
+				"image": "@stat-years"
+			}
+		},
+		"story": {
+			"label": "قصتنا",
+			"heading": "نحن *Purple Rock*.\nوُلدنا في دبي.\nوتوسّعنا إلى جدة.",
+			"text": "<p>نجمع بين التميّز الأمني والتقني ونمو الأعمال من خلال التخطيط الاستراتيجي والحلول المبتكرة والدعم المتفاني.</p><p>انضم إلى فريق مبادر يقدّر الخبرة والعمل الجماعي في كل مشروع.</p>",
+			"link_1": {
+				"url": "#contact",
+				"title": "تواصل معنا"
+			},
+			"link_2": {
+				"url": "#contact",
+				"title": "انضم إلى فريقنا"
+			},
+			"image": "@story-dubai",
+			"image_alt": "أفق مدينة دبي"
+		},
+		"certification": {
+			"label": "الشهادات",
+			"heading": "نلتزم بالجودة وبجميع القواعد والمعايير المعتمدة في مجال السلامة من الحرائق.",
+			"item_1": {
+				"logo": "@certification-sira",
+				"caption": "معتمدون من SIRA"
+			},
+			"item_2": {
+				"logo": "@certification-mcc",
+				"caption": "معتمدون من MCC"
+			}
+		},
+		"news": {
+			"label": "آخر المستجدات",
+			"heading": "أحدث الأخبار من Purple Rock"
+		},
+		"contact": {
+			"label": "تواصل معنا",
+			"heading": "نحن مزود خدمات متكامل في طليعة الحلول المتطورة لأمن تقنية المعلومات والبنية التحتية.",
+			"link": {
+				"url": "mailto:info@purplerock.com",
+				"title": "راسلنا"
+			},
+			"contact_label": "راسلنا",
+			"email": "info@purplerock.com",
+			"phone": "+971 4 3233 914",
+			"social_label": "تابعنا على",
+			"social_1": {
+				"url": "#",
+				"title": "لينكدإن"
+			},
+			"social_2": {
+				"url": "#",
+				"title": "إنستغرام"
+			}
+		},
+		"footer": {
+			"address_1": {
+				"title": "الإمارات العربية المتحدة",
+				"text": "Purple Rock Security Control Trading LLC\nمبنى الشيخ حمدان، مبنى دبي الدولي للعقارات، مكتب M02، دبي\nص.ب. 37502، القوز، دبي، الإمارات العربية المتحدة"
+			},
+			"address_2": {
+				"title": "المملكة العربية السعودية",
+				"text": "Purple Rock Security and Information Technology Est\nمبنى 6700، شارع الأشهب، حي مشرفة 4050\nص.ب. 23335، جدة، المملكة العربية السعودية"
+			},
+			"contact_title": "اتصل بنا",
+			"contact_text": "<p>الإمارات العربية المتحدة<br><span dir=\"ltr\">+971 4 3233914</span><br><a href=\"mailto:hello@purplerockdubai.com\">hello@purplerockdubai.com</a></p><p>المملكة العربية السعودية<br><span dir=\"ltr\">+971 503899307</span><br><a href=\"mailto:KSA@purplerockdubai.com\">KSA@purplerockdubai.com</a></p>",
+			"copyright": "©2025 Purple Rock Security Control Trading LLC. جميع الحقوق محفوظة"
+		}
+	},
+	"items": {
+		"pr_service": [
+			{
+				"title": "تأجير وحلول تقنية المعلومات للفعاليات",
+				"image": "service-event-rentals",
+				"service_text": "نقدّم دعماً متكاملاً ومُداراً لتقنية المعلومات في الإمارات العربية المتحدة والمملكة العربية السعودية، ونحافظ على سير أعمالك بسلاسة وأمان وكفاءة، لتركّز على النمو دون القلق بشأن تقنية المعلومات.",
+				"service_link": {
+					"url": "#contact",
+					"title": "اعرف المزيد"
+				}
+			},
+			{
+				"title": "خدمات تقنية المعلومات المُدارة",
+				"image": "service-managed-it",
+				"service_text": "مراقبة يومية ودعم وصيانة لأنظمتك من فريق متخصص واحد.",
+				"service_link": {
+					"url": "#contact",
+					"title": "اعرف المزيد"
+				}
+			},
+			{
+				"title": "البنية التحتية لتقنية المعلومات",
+				"image": "service-infrastructure",
+				"service_text": "شبكات وخوادم وكابلات منظّمة، مصممة ومركّبة لتواكب نمو أعمالك.",
+				"service_link": {
+					"url": "#contact",
+					"title": "اعرف المزيد"
+				}
+			},
+			{
+				"title": "خدمات تقنية المعلومات",
+				"image": "service-event-rentals",
+				"service_text": "دعم عملي لتقنية المعلومات في المكاتب والمواقع والفعاليات، من الإعداد حتى التشغيل اليومي.",
+				"service_link": {
+					"url": "#contact",
+					"title": "اعرف المزيد"
+				}
+			},
+			{
+				"title": "أنظمة الجهد المنخفض والأمن",
+				"image": "service-managed-it",
+				"service_text": "كاميرات المراقبة والتحكم في الدخول وأنظمة الجهد المنخفض الأخرى، ضمن حل واحد متكامل.",
+				"service_link": {
+					"url": "#contact",
+					"title": "اعرف المزيد"
+				}
+			},
+			{
+				"title": "الحلول السحابية",
+				"image": "service-infrastructure",
+				"service_text": "خدمات سحابية آمنة تضمن توفر بياناتك وتبقي فرقك على اتصال.",
+				"service_link": {
+					"url": "#contact",
+					"title": "اعرف المزيد"
+				}
+			},
+			{
+				"title": "SIRA",
+				"image": "service-managed-it",
+				"service_text": "أنظمة أمنية تتوافق مع متطلبات مؤسسة تنظيم الصناعة الأمنية.",
+				"service_link": {
+					"url": "#contact",
+					"title": "اعرف المزيد"
+				}
+			}
+		],
+		"pr_team": [
+			{
+				"title": "نيثين راغوناث",
+				"image": "team-nithin-raghunath",
+				"team_role": "مستشار أول لتقنية المعلومات"
+			},
+			{
+				"title": "عضو الفريق",
+				"image": "team-member-2",
+				"team_role": "مهندس أمن"
+			},
+			{
+				"title": "عضو الفريق",
+				"image": "team-member-3",
+				"team_role": "أخصائي شبكات"
+			},
+			{
+				"title": "عضو الفريق",
+				"image": "team-member-4",
+				"team_role": "مدير مشروع"
+			}
+		],
+		"pr_case_study": [
+			{
+				"title": "XP",
+				"image": "case-xp",
+				"case_link": {
+					"url": "#projects",
+					"title": "عرض دراسة الحالة"
+				}
+			},
+			{
+				"title": "WWE",
+				"image": "case-wwe",
+				"case_link": {
+					"url": "#projects",
+					"title": "عرض دراسة الحالة"
+				}
+			},
+			{
+				"title": "داكار",
+				"image": "case-dakar",
+				"case_link": {
+					"url": "#projects",
+					"title": "عرض دراسة الحالة"
+				}
+			},
+			{
+				"title": "تأجير معدات تقنية المعلومات للفعاليات",
+				"image": "service-event-rentals",
+				"case_link": {
+					"url": "#projects",
+					"title": "عرض دراسة الحالة"
+				}
+			},
+			{
+				"title": "البنية التحتية لتقنية المعلومات",
+				"image": "service-infrastructure",
+				"case_link": {
+					"url": "#projects",
+					"title": "عرض دراسة الحالة"
+				}
+			}
+		],
+		"pr_testimonial": [
+			{
+				"title": "ClearSense",
+				"image": "testimonial-clearsense",
+				"testimonial_quote": "أصبحت Purple Rock ركيزة أساسية لتلبية احتياجاتنا الأمنية. فريقها مبادر، ويبقينا على اطلاع دائم، ويلتزم بجميع المواعيد النهائية. وبصفتي رئيساً تنفيذياً، هذا هو الشريك الموثوق الذي يتمنى الجميع وجوده إلى جانبهم.",
+				"testimonial_person": "فير دافيندر سينغ",
+				"testimonial_logo": "@testimonial-clearsense-logo"
+			},
+			{
+				"title": "اسم الشركة",
+				"image": "team-member-4",
+				"testimonial_quote": "هذه شهادة نموذجية. استبدلها باقتباس حقيقي من أحد العملاء في لوحة التحكم، ضمن قسم Testimonials.",
+				"testimonial_person": "اسم العميل"
+			}
+		],
+		"pr_client": [
+			{
+				"title": "هزاع بن زايد",
+				"image": "client-hazza-bin-zayed"
+			},
+			{
+				"title": "الخليج للسكر",
+				"image": "client-al-khaleej-sugar"
+			},
+			{
+				"title": "راك بنك",
+				"image": "client-rakbank"
+			},
+			{
+				"title": "African + Eastern",
+				"image": "client-african-eastern"
+			},
+			{
+				"title": "المدرسة الهندية الثانوية",
+				"image": "client-indian-high-school"
+			},
+			{
+				"title": "Arabia Gas",
+				"image": "client-arabia-gas"
+			}
+		]
+	},
+	"category": "رؤى",
+	"posts": [
+		{
+			"title": "تجربة العملاء",
+			"excerpt": "حلول سريعة لمشاكل الاتصال الشائعة بشبكة الواي فاي في دبي [تحديثات 2024]"
+		},
+		{
+			"title": "إدارة قوائم الانتظار",
+			"excerpt": "حلول متقدمة لإدارة قوائم الانتظار لتعزيز كفاءة المستشفيات ورضا المرضى"
+		},
+		{
+			"title": "العمل عن بُعد",
+			"excerpt": "دليل إعداد الوصول عن بُعد: خطوات عملية للعمل عن بُعد بسلاسة في دبي"
+		},
+		{
+			"title": "المراقبة بالفيديو",
+			"excerpt": "ما يجب التحقق منه قبل تركيب نظام كاميرات المراقبة في شركتك"
+		},
+		{
+			"title": "أمن السحابة",
+			"excerpt": "خطوات بسيطة للحفاظ على أمان بيانات شركتك في السحابة"
+		}
+	],
+	"post_content": "هذه مقالة نموذجية. يشمل التقييم الصفحة الرئيسية فقط، لذا فإن النص الكامل نص مؤقت.",
+	"menus": {
+		"primary": [
+			{
+				"title": "من نحن",
+				"url": "#about"
+			},
+			{
+				"title": "الحلول والخدمات",
+				"url": "#services"
+			},
+			{
+				"title": "المشاريع",
+				"url": "#projects"
+			},
+			{
+				"title": "رؤى",
+				"url": "#insights"
+			}
+		],
+		"footer": [
+			{
+				"title": "من نحن",
+				"url": "#about",
+				"children": [
+					{
+						"title": "من نحن",
+						"url": "#about"
+					},
+					{
+						"title": "تعرّف على مؤسسنا",
+						"url": "#team"
+					},
+					{
+						"title": "عملاؤنا",
+						"url": "#clients"
+					},
+					{
+						"title": "شهادات العملاء",
+						"url": "#testimonials"
+					},
+					{
+						"title": "الأسئلة الشائعة",
+						"url": "#"
+					}
+				]
+			},
+			{
+				"title": "الحلول والخدمات",
+				"url": "#services",
+				"children": [
+					{
+						"title": "تأجير وحلول تقنية المعلومات للفعاليات",
+						"url": "#services"
+					},
+					{
+						"title": "خدمات تقنية المعلومات",
+						"url": "#services"
+					},
+					{
+						"title": "خدمات تقنية المعلومات المُدارة",
+						"url": "#services"
+					},
+					{
+						"title": "البنية التحتية لتقنية المعلومات",
+						"url": "#services"
+					},
+					{
+						"title": "أنظمة الجهد المنخفض والأمن",
+						"url": "#services"
+					},
+					{
+						"title": "الحلول السحابية",
+						"url": "#services"
+					},
+					{
+						"title": "SIRA",
+						"url": "#certification"
+					}
+				]
+			},
+			{
+				"title": "المشاريع",
+				"url": "#projects"
+			},
+			{
+				"title": "رؤى",
+				"url": "#insights"
+			}
+		],
+		"legal": [
+			{
+				"title": "سياسة الخصوصية",
+				"url": "#"
+			},
+			{
+				"title": "شروط الاستخدام",
+				"url": "#"
+			}
+		]
+	}
+}

@@ -1,0 +1,10 @@
+.DS_Store
+assets-raw/
+planning/font-compare.html
+.claude/
+dist/
+*.zip
+*.sql
+wp-config.php
+node_modules/
+STUDY-GUIDE.md

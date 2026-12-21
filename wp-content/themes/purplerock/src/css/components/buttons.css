@@ -1,0 +1,92 @@
+/* Pill button: a white disc with an arrow, then the label. */
+.button {
+	--disc: max(44px, 54.66 * var(--u));
+
+	display: inline-flex;
+	align-items: center;
+	gap: max(10px, 14 * var(--u));
+	padding: 2px;
+	padding-inline-end: max(18px, 26 * var(--u));
+	border-radius: 99px;
+	background: var(--color-purple-light);
+	color: var(--color-white);
+	font-size: var(--size-body);
+	font-weight: 500;
+	line-height: 1.2;
+	white-space: nowrap;
+	transition: background-color 0.3s;
+}
+
+.button__icon {
+	display: grid;
+	place-items: center;
+	width: var(--disc);
+	height: var(--disc);
+	border-radius: 50%;
+	background: var(--color-white);
+	color: var(--color-purple);
+	overflow: hidden;
+	transition: transform 0.4s var(--ease);
+}
+
+.button__icon .icon {
+	width: 1.375rem;
+	height: 1.375rem;
+}
+
+.button:hover {
+	background: var(--color-purple);
+}
+
+.button:hover .button__icon {
+	transform: rotate(calc(45deg * var(--dir)));
+}
+
+.button--dark {
+	--disc: max(40px, 45 * var(--u));
+
+	background: var(--color-black);
+}
+
+.button--dark .button__icon {
+	background: linear-gradient(var(--color-purple-light), var(--color-purple));
+	color: var(--color-white);
+}
+
+/* Large text links with an arrow, separated by lines. */
+.link-rows > li {
+	border-top: 1px solid var(--row-line, var(--color-line));
+}
+
+.link-row {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 24px;
+	min-height: max(80px, 120 * var(--u));
+	padding-block: max(16px, 24 * var(--u));
+	padding-inline-start: calc(28 * var(--u));
+	font-size: var(--size-link);
+	font-weight: var(--weight-heading);
+	line-height: 1.4;
+}
+
+.link-row__text {
+	max-width: 13em;
+	transition: transform 0.4s var(--ease);
+}
+
+.link-row .icon {
+	width: max(32px, 45 * var(--u));
+	height: max(32px, 45 * var(--u));
+	color: var(--color-purple);
+	transition: translate 0.4s var(--ease);
+}
+
+.link-row:hover .link-row__text {
+	transform: translateX(calc(8px * var(--dir)));
+}
+
+.link-row:hover .icon {
+	translate: calc(5px * var(--dir)) -5px;
+}

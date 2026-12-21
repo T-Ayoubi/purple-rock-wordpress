@@ -1,0 +1,70 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Purple Rock 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: \n"
+"X-Domain: purplerock\n"
+
+msgid "Services"
+msgstr ""
+
+msgid "Previous"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "Purple Rock in numbers"
+msgstr ""
+
+msgid "Previous testimonial"
+msgstr ""
+
+msgid "Skip to content"
+msgstr ""
+
+msgid "Next testimonial"
+msgstr ""
+
+msgid "Header menu"
+msgstr ""
+
+msgid "Footer columns (top level = column title)"
+msgstr ""
+
+msgid "Footer legal links"
+msgstr ""
+
+msgid "Footer"
+msgstr ""
+
+msgid "Menu"
+msgstr ""
+
+msgid "Nothing found"
+msgstr ""
+
+msgid "Go to the homepage"
+msgstr ""
+
+#, php-format
+msgid "Show case study: %s"
+msgstr ""
+
+msgid "Main"
+msgstr ""
+
+msgid "Previous person"
+msgstr ""
+
+msgid "Next person"
+msgstr ""
+
+msgid "Back to top"
+msgstr ""
+
+#, php-format
+msgid "The Purple Rock theme needs these plugins to be active: %s."
+msgstr ""

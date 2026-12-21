@@ -1,0 +1,147 @@
+/*
+ * Track slider. JavaScript only sets --position; the movement is CSS.
+ * --visible is the number of cards in view and is also read by the script.
+ */
+.slider {
+	--visible: 3;
+	--slide-gap: var(--gap);
+	--position: 0;
+}
+
+.slider__viewport {
+	overflow: hidden;
+	touch-action: pan-y;
+}
+
+.slider__track {
+	--step: calc((100% + var(--slide-gap)) / var(--visible));
+
+	display: flex;
+	gap: var(--slide-gap);
+	transform: translateX(calc(var(--position) * var(--step) * -1 * var(--dir) + var(--drag, 0px)));
+	transition: transform var(--duration) var(--ease);
+}
+
+/* Follow the finger directly while dragging. */
+.is-dragging {
+	cursor: grabbing;
+	-webkit-user-select: none;
+	user-select: none;
+}
+
+.is-dragging .slider__track {
+	transition: none;
+}
+
+.slider__slide {
+	flex: 0 0 calc((100% - (var(--visible) - 1) * var(--slide-gap)) / var(--visible));
+	min-width: 0;
+}
+
+/* "Grow" slider: four columns, and the active card takes two of them. */
+.slider--grow .slider__track {
+	--step: calc((100% + var(--slide-gap)) / 4);
+}
+
+.slider--grow .slider__slide {
+	flex-basis: calc((100% - 3 * var(--slide-gap)) / 4);
+	transition: flex-basis var(--duration) var(--ease);
+}
+
+.slider--grow .slider__slide.is-active {
+	flex-basis: calc((100% - var(--slide-gap)) / 2);
+}
+
+.slider-counter {
+	font-family: "IBM Plex Mono", ui-monospace, monospace;
+	font-size: max(13px, 14 * var(--u));
+	white-space: nowrap;
+}
+
+.slider-bar {
+	position: relative;
+	display: flex;
+	align-items: stretch;
+	justify-content: space-between;
+	padding-inline-start: var(--margin);
+	height: max(56px, 80 * var(--u));
+	border-block: 1px solid var(--color-line);
+}
+
+.slider-bar .slider-counter {
+	align-self: center;
+}
+
+/* Two decorative squares with a diagonal, as in the design. */
+.slider-bar__lines {
+	--diagonal: linear-gradient(var(--to-corner), transparent calc(50% - 0.5px), var(--color-line) 50%, transparent calc(50% + 0.5px));
+	--edge: linear-gradient(var(--color-line), var(--color-line));
+
+	position: absolute;
+	inset-block: 0;
+	inset-inline-start: calc(867 * var(--u));
+	width: calc(551 * var(--u));
+	border-inline: 1px solid var(--color-line);
+	background:
+		var(--diagonal) left / calc(78 * var(--u)) 100% no-repeat,
+		var(--diagonal) right / calc(78 * var(--u)) 100% no-repeat,
+		var(--edge) calc(78 * var(--u)) 0 / 1px 100% no-repeat,
+		var(--edge) calc(100% - 78 * var(--u)) 0 / 1px 100% no-repeat;
+}
+
+.slider-bar__buttons {
+	display: flex;
+	margin-inline-end: var(--margin);
+	border-inline: 1px solid var(--color-line);
+}
+
+.slider-button {
+	display: grid;
+	place-items: center;
+	width: max(56px, 79 * var(--u));
+	transition: background-color 0.3s, opacity 0.3s;
+}
+
+.slider-button:hover:not(:disabled) {
+	background: var(--color-lavender);
+}
+
+.slider-button[data-slider-next]:not(:disabled) {
+	background: var(--color-lavender);
+}
+
+.slider-button:hover[data-slider-next]:not(:disabled) {
+	background: var(--color-purple);
+	color: var(--color-white);
+}
+
+.slider-button:disabled {
+	cursor: default;
+	opacity: 0.35;
+}
+
+@media (max-width: 1023px) {
+	.slider {
+		--visible: 2;
+	}
+
+	.slider-bar__lines {
+		display: none;
+	}
+
+	.slider--grow .slider__track {
+		--step: calc((100% + var(--slide-gap)) / var(--visible));
+	}
+
+	.slider--grow .slider__slide,
+	.slider--grow .slider__slide.is-active {
+		flex-basis: calc((100% - (var(--visible) - 1) * var(--slide-gap)) / var(--visible));
+	}
+}
+
+/* A fraction shows the edge of the next card, which invites a swipe. */
+@media (max-width: 767px) {
+	.slider {
+		--visible: 1.12;
+	}
+}

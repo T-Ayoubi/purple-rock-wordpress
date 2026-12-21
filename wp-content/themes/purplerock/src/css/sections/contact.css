@@ -1,0 +1,137 @@
+.contact {
+	display: grid;
+	grid-template-columns: calc(945 * var(--u)) 1fr;
+	max-width: var(--container);
+	min-height: calc(597 * var(--u));
+	margin-inline: auto;
+}
+
+.contact__title {
+	max-width: calc(830 * var(--u));
+	padding: calc(37 * var(--u)) var(--margin) calc(48 * var(--u));
+}
+
+.contact__title .label {
+	margin-bottom: calc(20 * var(--u));
+	color: var(--color-purple);
+}
+
+.contact__title .button {
+	margin-top: calc(56 * var(--u));
+}
+
+.contact__details {
+	margin-inline-end: var(--margin);
+	padding-top: calc(219 * var(--u));
+	border-inline-start: 1px solid var(--color-line);
+	text-align: end;
+}
+
+.contact__block {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	height: calc(189 * var(--u));
+	padding-top: calc(16 * var(--u));
+	border-top: 1px solid var(--color-line);
+}
+
+.contact__block .label {
+	color: var(--color-purple);
+}
+
+/* Decorative square with a diagonal. */
+.contact__block::before {
+	position: absolute;
+	inset-block: 0;
+	inset-inline-start: 0;
+	width: calc(191 * var(--u));
+	border-inline-end: 1px solid var(--color-line);
+	background: linear-gradient(var(--to-corner), transparent calc(50% - 0.5px), var(--color-line) 50%, transparent calc(50% + 0.5px));
+	content: "";
+}
+
+.contact__line {
+	font-size: var(--size-card-heading);
+	font-weight: var(--weight-heading);
+	line-height: 1.35;
+	transition: color 0.2s;
+}
+
+.contact__line:hover {
+	color: var(--color-purple);
+}
+
+.contact__social {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+	gap: 8px;
+	margin-top: 12px;
+}
+
+.contact__social a {
+	display: grid;
+	place-items: center;
+	min-width: 159px;
+	min-height: 46px;
+	padding: 8px 24px;
+	border: 1px solid var(--color-black);
+	border-radius: 99px;
+	font-size: var(--size-body);
+	font-weight: 500;
+	transition: background-color 0.3s, color 0.3s;
+}
+
+.contact__social a:hover {
+	background: var(--color-black);
+	color: var(--color-white);
+}
+
+@media (max-width: 1023px) {
+	.contact {
+		grid-template-columns: 1fr;
+		min-height: 0;
+	}
+
+	.contact__title {
+		max-width: none;
+		padding-block: 48px 40px;
+	}
+
+	.contact__title .label {
+		margin-bottom: 14px;
+	}
+
+	.contact__title .button {
+		margin-top: 28px;
+	}
+
+	.contact__details {
+		margin-inline: var(--margin);
+		padding: 0;
+		border: 0;
+		text-align: start;
+	}
+
+	.contact__block {
+		align-items: flex-start;
+		height: auto;
+		padding-block: 24px 32px;
+	}
+
+	.contact__block::before {
+		display: none;
+	}
+
+	.contact__social {
+		justify-content: flex-start;
+	}
+}
+
+@media (max-width: 480px) {
+	.contact__social a {
+		min-width: 0;
+	}
+}

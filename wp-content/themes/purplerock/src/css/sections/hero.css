@@ -1,0 +1,312 @@
+.hero {
+	overflow: clip;
+}
+
+.hero__stage {
+	position: relative;
+	display: grid;
+	align-items: start;
+	max-width: var(--container);
+	height: calc(933 * var(--u));
+	padding-top: calc(164 * var(--u));
+	margin-inline: auto;
+}
+
+.hero__network {
+	position: absolute;
+	inset: calc(-86 * var(--u)) auto auto 0;
+	width: 100%;
+	max-width: none;
+	pointer-events: none;
+}
+
+.hero__title {
+	position: relative;
+	font-size: calc(160 * var(--u));
+	font-weight: 590;
+	line-height: 0.906;
+	letter-spacing: -0.034em;
+	text-transform: uppercase;
+	white-space: nowrap;
+}
+
+.hero__line {
+	display: block;
+}
+
+.hero__line--1 { margin-inline-start: 1.19em; }
+.hero__line--2 { margin-inline-start: 1.55em; }
+.hero__line--3 { margin-inline-start: 0.87em; }
+.hero__line--4 { margin-inline-start: 3.02em; }
+
+.hero__badges {
+	position: absolute;
+	inset: 0;
+}
+
+/* The pill stands in for this letter; the letter stays for screen readers. */
+.hero__slot {
+	position: relative;
+	display: inline-block;
+	width: 0.72em;
+	color: transparent;
+}
+
+.hero__slot--empty {
+	height: 0.72em;
+	margin-inline: 0.06em;
+	vertical-align: -0.04em;
+}
+
+/* Gradient pills. Sizes are in em, so they follow the title. */
+.hero-pill {
+	position: absolute;
+	z-index: 1;
+	left: 50%;
+	width: 0.72em;
+	height: 6em;
+	margin-left: -0.36em;
+}
+
+.hero-pill--up {
+	bottom: calc(50% - 0.27em);
+	border-radius: 0 0 0.36em 0.36em;
+	background: linear-gradient(to top, var(--color-purple-light) 0.36em, var(--color-ink) 1.9em);
+}
+
+.hero-pill--down {
+	top: calc(50% - 0.45em);
+	border-radius: 0.36em 0.36em 0 0;
+	background: linear-gradient(to bottom, var(--color-purple-light) 0.4em, var(--color-ink) 1.5em);
+}
+
+.hero__slot--empty .hero-pill--up { bottom: 0; }
+.hero__slot--empty .hero-pill--down { top: 0; }
+
+.hero-pill__circle {
+	position: absolute;
+	inset-inline: 0;
+	display: grid;
+	place-items: center;
+	aspect-ratio: 1;
+	border-radius: 50%;
+	background: linear-gradient(var(--color-purple), var(--color-purple-deep));
+	box-shadow: 0 0.06em 0.2em rgb(140 99 228 / 39%);
+	color: var(--color-white);
+}
+
+.hero-pill--up .hero-pill__circle { bottom: 0; }
+.hero-pill--down .hero-pill__circle { top: 0; }
+
+.hero-pill__circle .icon {
+	width: 0.26em;
+	height: 0.26em;
+}
+
+.hero-pill__text {
+	position: absolute;
+	bottom: 0.84em;
+	left: 50%;
+	height: 15em;
+	font-size: 0.125em;
+	font-weight: 400;
+	line-height: 1.05;
+	letter-spacing: 0;
+	text-transform: none;
+	white-space: normal;
+	color: var(--color-white);
+	writing-mode: vertical-rl;
+	transform: translateX(-50%) rotate(180deg);
+}
+
+.hero-pill__text::before {
+	content: attr(data-text);
+}
+
+/* `bottom` above is in the text's own em, so correct it to the title's em. */
+.hero-pill--up .hero-pill__text {
+	bottom: 6.6em;
+}
+
+.hero__badge {
+	position: absolute;
+	width: calc(120 * var(--u));
+}
+
+/* Positions from the design, as a share of the 1920 x 933 stage. */
+.hero__badge--1 { inset-inline-start: 24.2%; top: 2.1%; }
+.hero__badge--2 { inset-inline-start: 62.3%; top: 10.8%; }
+.hero__badge--3 { inset-inline-start: 88.3%; top: 16.6%; }
+.hero__badge--4 { inset-inline-start: 3.9%; top: 32.7%; }
+.hero__badge--5 { inset-inline-start: 78.4%; top: 53.3%; }
+.hero__badge--6 { inset-inline-start: 9.8%; top: 76%; }
+.hero__badge--7 { inset-inline-start: 48.7%; top: 81.2%; }
+.hero__badge--8 { inset-inline-start: 86.3%; top: 82.9%; }
+
+.hero__summary {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+}
+
+.hero__bar {
+	position: relative;
+	display: grid;
+	grid-template-columns: 1fr auto 1fr;
+	align-items: center;
+	min-height: calc(68 * var(--u));
+	/* Full-width bar whose content lines up with the container. */
+	padding-inline: max(var(--margin), (100% - var(--container)) / 2 + var(--margin));
+	border-top: 1px solid rgb(0 0 0 / 29%);
+	background: var(--color-white);
+	font-size: max(15px, 18 * var(--u));
+	line-height: 1.4;
+}
+
+.hero__work,
+.hero__scroll,
+.hero__certifications {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.hero__work {
+	justify-self: start;
+}
+
+.hero__work .icon {
+	width: 15px;
+	height: 15px;
+	color: var(--color-purple);
+	transition: transform 0.6s var(--ease);
+}
+
+.hero__work:hover .icon {
+	transform: rotate(180deg);
+}
+
+.hero__scroll .icon {
+	width: 24px;
+	height: 28px;
+	color: var(--color-purple);
+}
+
+.icon__wheel {
+	animation: scroll-hint 1.8s var(--ease) infinite;
+}
+
+@keyframes scroll-hint {
+	0% { transform: translateY(0); opacity: 0; }
+	30% { opacity: 1; }
+	100% { transform: translateY(8px); opacity: 0; }
+}
+
+.hero__certifications {
+	justify-self: end;
+	gap: 16px;
+	font-size: max(14px, 14 * var(--u));
+}
+
+.hero__certifications span::after {
+	display: inline-block;
+	width: calc(44 * var(--u));
+	height: 1px;
+	margin-inline-start: 16px;
+	background: var(--color-purple-light);
+	content: "";
+	vertical-align: middle;
+}
+
+.hero__certifications img {
+	width: auto;
+	height: max(36px, 54 * var(--u));
+}
+
+/* Arabic words are shorter, so the lines step differently: the first line has
+   to end before the pill that rises from the second one. */
+:root[dir="rtl"] .hero__line--1 { margin-inline-start: 0.35em; }
+:root[dir="rtl"] .hero__line--2 { margin-inline-start: 2.75em; }
+
+@media (max-width: 1023px) {
+	.hero__stage {
+		height: auto;
+		padding-block: 96px 200px;
+	}
+
+	.hero__title {
+		font-size: 9.4vw;
+		line-height: 1;
+	}
+
+	.hero__line--1 { margin-inline-start: 0.6em; }
+	.hero__line--2 { margin-inline-start: 0.45em; }
+	.hero__line--3 { margin-inline-start: 0.45em; }
+	.hero__line--4 { margin-inline-start: 1.9em; }
+
+	.hero__network {
+		width: 1200px;
+		inset: -120px auto auto -300px;
+	}
+
+	.hero__badge {
+		width: clamp(56px, 11vw, 92px);
+	}
+
+	.hero-pill__text {
+		display: none;
+	}
+
+	/* Ends above the paragraph. */
+	.hero-pill--down {
+		height: calc(0.95em + 72px);
+		border-radius: 0.36em;
+	}
+
+	/* The pill text is too small to read here, so it becomes a paragraph. */
+	.hero__summary {
+		inset-inline: var(--margin);
+		bottom: 40px;
+		width: auto;
+		max-width: 24em;
+		height: auto;
+		clip-path: none;
+		font-size: var(--size-lead);
+	}
+
+	.hero__badge--1 { inset-inline-start: 6%; top: 16px; }
+	.hero__badge--2 { inset-inline-start: 40%; top: 8px; }
+	.hero__badge--3 { inset-inline-start: 80%; top: 14px; }
+	.hero__badge--5 { inset-inline-start: 82%; top: auto; bottom: 130px; }
+	.hero__badge--6 { inset-inline-start: 6%; top: auto; bottom: 126px; }
+
+	.hero__badge--4,
+	.hero__badge--7,
+	.hero__badge--8 {
+		display: none;
+	}
+
+	.hero__bar {
+		grid-template-columns: 1fr auto;
+		gap: 8px 16px;
+		padding-block: 14px;
+	}
+
+	.hero__certifications {
+		grid-column: 1 / -1;
+		justify-self: stretch;
+		justify-content: space-between;
+	}
+
+	.hero__certifications span {
+		margin-inline-end: auto;
+	}
+}
+
+@media (max-width: 480px) {
+	.hero__certifications span::after {
+		display: none;
+	}
+}

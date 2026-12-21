@@ -1,0 +1,75 @@
+/* Design tokens, taken from the Figma file. */
+:root {
+	--color-purple: #613d97;
+	--color-purple-light: #8c63e4;
+	--color-purple-deep: #542e8c;
+	--color-ink: #171717;
+	--color-black: #000;
+	--color-white: #fff;
+	--color-line: #d9d9d9;
+	--color-line-dark: #555;
+	--color-lavender: #efecf5;
+	--color-muted: rgb(0 0 0 / 62%);
+	--color-accent: var(--color-purple);
+
+	/* 1 design pixel. Scales the 1920px layout down to 1024px and stops there. */
+	--u: min(100vw / 1920, 1px);
+
+	--font-body: "Outfit", system-ui, sans-serif;
+	--font-label: "IBM Plex Mono", ui-monospace, monospace;
+	--weight-heading: 560;
+	--weight-regular: 400;
+	--tracking-heading: -0.012em;
+	--leading-heading: 1.125;
+
+	--size-heading: calc(64 * var(--u));
+	--size-card-heading: calc(36 * var(--u));
+	--size-lead: max(16px, 20 * var(--u));
+	--size-body: max(15px, 16 * var(--u));
+	--size-link: max(16px, 20 * var(--u));
+	--size-label: max(12px, 14 * var(--u));
+
+	--margin: calc(30 * var(--u));
+	--gap: calc(30 * var(--u));
+	--radius: 20px;
+	--container: 1920px;
+	--header-height: calc(86 * var(--u));
+
+	--ease: cubic-bezier(0.22, 1, 0.36, 1);
+	--duration: 0.7s;
+
+	/* Flips every horizontal transform in right-to-left layouts. */
+	--dir: 1;
+	--to-corner: to bottom right;
+}
+
+:root[dir="rtl"] {
+	--dir: -1;
+	--to-corner: to bottom left;
+	--font-body: "IBM Plex Sans Arabic", "Outfit", system-ui, sans-serif;
+	--font-label: "IBM Plex Sans Arabic", "Outfit", system-ui, sans-serif;
+	--weight-heading: 600;
+	--tracking-heading: 0;
+	--leading-heading: 1.35;
+	--size-heading: calc(58 * var(--u));
+	--size-label: max(13px, 16 * var(--u));
+}
+
+@media (max-width: 1023px) {
+	:root {
+		--size-heading: clamp(2rem, 1.1rem + 3.6vw, 3.25rem);
+		--size-card-heading: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+		--size-lead: 1.0625rem;
+		--size-body: 1rem;
+		--size-link: 1.125rem;
+		--size-label: 0.8125rem;
+		--margin: clamp(16px, 4vw, 32px);
+		--gap: 20px;
+		--header-height: 72px;
+	}
+
+	:root[dir="rtl"] {
+		--size-heading: clamp(1.875rem, 1.05rem + 3.3vw, 3rem);
+		--size-label: 0.9375rem;
+	}
+}

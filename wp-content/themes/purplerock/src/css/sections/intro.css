@@ -1,0 +1,119 @@
+.intro {
+	background: rgb(97 61 151 / 10%);
+}
+
+.intro .grid {
+	position: relative;
+	padding-block: calc(41 * var(--u)) calc(56 * var(--u));
+}
+
+.intro__label {
+	padding-top: calc(10 * var(--u));
+}
+
+.intro__body {
+	grid-column: 2 / 5;
+}
+
+.intro__body .heading {
+	max-width: calc(1140 * var(--u));
+}
+
+.intro__text {
+	max-width: calc(760 * var(--u));
+	margin-top: calc(54 * var(--u));
+	font-size: var(--size-lead);
+	line-height: 1.3;
+}
+
+:root[dir="rtl"] .intro__text {
+	line-height: 1.7;
+}
+
+.circle-link {
+	position: absolute;
+	z-index: 1;
+	inset-inline-start: calc(1634 * var(--u));
+	bottom: calc(78 * var(--u));
+	display: grid;
+	place-content: center;
+	justify-items: center;
+	gap: 4px;
+	width: calc(162 * var(--u));
+	height: calc(162 * var(--u));
+	border-radius: 50%;
+	background: var(--color-black);
+	color: var(--color-white);
+	font-size: max(14px, 20 * var(--u));
+	font-weight: var(--weight-heading);
+	transition: background-color 0.4s, transform 0.5s var(--ease);
+}
+
+.circle-link .icon {
+	width: calc(45 * var(--u));
+	height: calc(45 * var(--u));
+	color: var(--color-purple-light);
+	transition: color 0.4s;
+}
+
+.circle-link:hover {
+	background: var(--color-purple);
+	transform: scale(1.06);
+}
+
+.circle-link:hover .icon {
+	color: var(--color-white);
+}
+
+.intro__lines {
+	--diagonal: linear-gradient(var(--to-corner), transparent calc(50% - 0.5px), var(--color-line) 50%, transparent calc(50% + 0.5px));
+
+	position: absolute;
+	inset-inline: calc(1418 * var(--u)) calc(30 * var(--u));
+	bottom: 0;
+	height: calc(150 * var(--u));
+	border: 1px solid var(--color-line);
+	border-bottom: 0;
+	background:
+		var(--diagonal) 0 0 / 33.333% 100%,
+		linear-gradient(to left, var(--color-line) 1px, transparent 1px) 0 0 / 33.333% 100%;
+}
+
+@media (max-width: 1023px) {
+	.intro .grid {
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 20px;
+		padding-block: 48px;
+	}
+
+	.intro__body .heading {
+		max-width: none;
+	}
+
+	.intro__text {
+		max-width: 38em;
+		margin-top: 24px;
+		line-height: 1.5;
+	}
+
+	.circle-link {
+		position: static;
+		align-self: flex-end;
+		width: 116px;
+		height: 116px;
+		font-size: 1rem;
+	}
+
+	.circle-link .icon {
+		width: 32px;
+		height: 32px;
+	}
+
+	.intro__lines {
+		inset-inline: auto var(--margin);
+		width: 240px;
+		height: 90px;
+	}
+}

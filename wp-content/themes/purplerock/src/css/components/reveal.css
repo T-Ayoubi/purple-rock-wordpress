@@ -1,0 +1,12 @@
+/*
+ * Start state for elements that GSAP animates in. It only applies when
+ * JavaScript runs (.has-js) and the visitor accepts motion, so content is
+ * never hidden without a script to show it again.
+ */
+@media (prefers-reduced-motion: no-preference) {
+	.has-js [data-reveal],
+	.has-js .hero__title,
+	.has-js .hero__badge {
+		visibility: hidden;
+	}
+}

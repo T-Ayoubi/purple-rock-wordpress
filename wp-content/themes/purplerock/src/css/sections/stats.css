@@ -1,0 +1,122 @@
+.stats {
+	background: var(--color-black);
+	color: var(--color-white);
+}
+
+.stats__list {
+	display: grid;
+	grid-template-columns: 456fr 474fr 472fr 458fr;
+	max-width: var(--container);
+	width: calc(100% - 2 * var(--margin));
+	max-width: calc(var(--container) - 60px);
+	min-height: calc(1268 * var(--u));
+	margin-inline: auto;
+	border-bottom: 1px solid var(--color-line-dark);
+}
+
+.stat:last-child {
+	border-inline-end: 1px solid var(--color-line-dark);
+}
+
+.stat {
+	--bar: 442;
+	--top: 249;
+	--image: 330;
+	--grow: 1;
+
+	position: relative;
+	border-inline-start: 1px solid var(--color-line-dark);
+	padding-top: calc(var(--top) * var(--u));
+}
+
+.stat--2 { --bar: 907; --top: 673; --image: 404; }
+.stat--3 { --bar: 615; --top: 460; --image: 303; }
+.stat--4 { --bar: 726; --top: 341; --image: 742; }
+
+/* The gradient column behind the image. */
+.stat::before {
+	position: absolute;
+	inset: 0 0 auto;
+	height: calc(var(--bar) * var(--u));
+	background: linear-gradient(rgb(97 61 151 / 0%), var(--color-purple));
+	content: "";
+	transform: scaleY(var(--grow));
+	transform-origin: top;
+}
+
+.stat__media {
+	position: relative;
+	height: calc(var(--image) * var(--u));
+	border-radius: var(--radius);
+	overflow: hidden;
+}
+
+.stat__media img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.stat__text {
+	position: relative;
+	margin-top: calc(-90 * var(--u));
+	text-align: center;
+}
+
+.stat__number {
+	display: block;
+	font-size: calc(128 * var(--u));
+	line-height: 0.95;
+	letter-spacing: -0.02em;
+	font-variant-numeric: tabular-nums;
+}
+
+.stat__label {
+	display: block;
+	margin-top: 8px;
+	font-size: var(--size-link);
+}
+
+@media (max-width: 1023px) {
+	.stats__list {
+		grid-template-columns: 1fr 1fr;
+		gap: 0 16px;
+		min-height: 0;
+		border: 0;
+	}
+
+	/* Two columns with a shared rhythm; the right one hangs lower. */
+	.stat,
+	.stat:last-child,
+	.stat--2,
+	.stat--3,
+	.stat--4 {
+		border: 0;
+		padding-top: 72px;
+	}
+
+	.stat:nth-child(even) {
+		top: 40px;
+	}
+
+	.stat::before {
+		inset-block: 0 auto;
+		height: calc(72px + 22vw);
+	}
+
+	.stat__media {
+		height: clamp(180px, 44vw, 380px);
+	}
+
+	.stat__text {
+		margin-top: -28px;
+	}
+
+	.stat__number {
+		font-size: clamp(3.25rem, 14vw, 6.5rem);
+	}
+
+	.stats__list {
+		padding-bottom: 104px;
+	}
+}
