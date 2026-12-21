@@ -85,6 +85,15 @@ Animations use GSAP (ScrollTrigger, SplitText). Sliders are small custom modules
 
 ## AI tools and workflow
 
-- **Claude Code (Anthropic)** was used throughout: reading the design, writing the PHP, CSS and JavaScript, the field groups and the importer, and testing in the browser.
-- **DeepL** produced the first Arabic translation, which was then edited with Claude. Claude also wrote the Arabic SEO texts and image descriptions.
-- **My part:** I directed the project and made the main decisions: Polylang for the two languages, ACF Free with custom code where it has no matching field, DeepL as the base for the Arabic, Yoast SEO and Wordfence, and Hostinger for the live site. I also set the priorities: a clear project structure, clean and secure code, smooth animations and a careful responsive layout.
+I led this project and used AI tools to help me build it.
+
+**My part**
+
+- Studied the brief and chose the approach: a custom theme, Polylang for the two languages, and ACF Free with custom code where it has no matching field.
+- Set up the hosting and the WordPress site, and chose the plugins, including Yoast SEO and Wordfence.
+- Set the requirements for the build: project structure, clean and secure code, smooth animations, responsive layouts, and DeepL as the base for the Arabic.
+
+**How AI helped**
+
+- **Claude Code (Anthropic)** wrote the code from my direction. It also helped with reading measurements from the Figma file, testing in the browser, the basic SEO setup and this README.
+- **DeepL** produced the first Arabic translation. Claude helped edit it and wrote the Arabic SEO texts and image descriptions.
