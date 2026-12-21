@@ -86,5 +86,5 @@ Animations use GSAP (ScrollTrigger, SplitText). Sliders are small custom modules
 ## AI tools and workflow
 
 - **Claude Code (Anthropic)** was used throughout: reading the design, writing the PHP, CSS and JavaScript, the field groups and the importer, and testing in the browser.
-- **DeepL** produced the first Arabic translation, which was then edited with Claude.
-- **My part:** <!-- TODO: describe your own review and decisions before submitting. -->
+- **DeepL** produced the first Arabic translation, which was then edited with Claude. Claude also wrote the Arabic SEO texts and image descriptions.
+- **My part:** I directed the project and made the main decisions: Polylang for the two languages, ACF Free with custom code where it has no matching field, DeepL as the base for the Arabic, Yoast SEO and Wordfence, and Hostinger for the live site. I also set the priorities: a clear project structure, clean and secure code, smooth animations and a careful responsive layout.
