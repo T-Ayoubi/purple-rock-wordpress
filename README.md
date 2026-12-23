@@ -4,6 +4,8 @@ A custom WordPress theme built from the Figma homepage. No page builder. All hom
 
 **Live site:** https://wealthy-mistyrose-grouse-38.hostingersite.com ([Arabic](https://wealthy-mistyrose-grouse-38.hostingersite.com/ar/))
 
+The site runs on my own Hostinger server and uses a temporary Hostinger domain for this assessment.
+
 ## Required plugins
 
 | Plugin | Purpose | Source |
