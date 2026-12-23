@@ -1,6 +1,6 @@
 .DS_Store
 assets-raw/
-planning/font-compare.html
+planning/
 .claude/
 dist/
 *.zip
